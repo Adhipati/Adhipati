@@ -77,4 +77,4 @@ N+ → A+ → CCNA → NSE4 → TLS/SSH → CyberArk PAM
 
 Open to collaborating on networking labs and learning projects.
 
-[LinkedIn](https://www.linkedin.com/in/pingadhipati/) · [YouTube](https://youtube.com/@adhipatishekhar?si=VOUBnM8hW0N_Ftiu) · [Email](mailto:adhipatishekhar@gmail.com)
+[Website](https://shekhardawadi.com.np/) · [LinkedIn](https://www.linkedin.com/in/pingadhipati/) · [YouTube](https://youtube.com/@adhipatishekhar?si=VOUBnM8hW0N_Ftiu) · [Email](mailto:adhipatishekhar@gmail.com)
